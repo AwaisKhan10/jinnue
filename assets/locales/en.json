@@ -1,0 +1,17 @@
+{
+  "agree_and_continue": "Agree and Continue",
+  "we_need_permission": "We need some permission",
+  "we_need_permission_detail": "It's important that you understand what information Jiinue collects, uses and how you can control it. We explain in detail in our updated Jiinue Privacy Policy and you can review the key points below.",
+  "we_need_permission_details":"Why does Jiinue use your data? To give you a customised Jiinue experience, improve our services, understand how users use Jiinue, and more.",
+  "information_collected": "Information Collected",
+  "privacy_policy": "Privacy Policy",
+  "terms_of_use": "Terms of Use",
+  "location": "Location",
+  "location_detail": "Jiinue collects location data to enable us to identify the location of leads you share on the app even when the app is closed or not in use.\n\nWe collect information on your location both precise and approximate.",
+  "contacts": "Contacts",
+  "contacts_details": "Jiinue collects your contact list to enable us to identify contacts you can add to the Chat feature to provide convenience when you add friends and also to invite your contacts to Jiinue.\n\nWe collect data from your contacts such as name, messages and notes",
+  "device_ids": "Device or Other IDs",
+  "device_ids_details": "We collect data on the type of device you’ve installed the app or other identifiers. We use this data to improve security when your account is being used on a different device.",
+  "biometric_login": "Biometric login",
+  "biometric_login_detail": "Jiinue uses your fingerprint for authentication  and to approve payments and withdraws."
+}
