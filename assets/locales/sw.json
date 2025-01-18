@@ -1,0 +1,17 @@
+{
+  "agree_and_continue": "Kubali na Endelea",
+  "we_need_permission": "Tunahitaji ruhusa fulani",
+  "we_need_permission_detail": "Ni muhimu kwamba uelewe ni taarifa gani Jiinue inakusanya, jinsi inavyotumia na jinsi unavyoweza kudhibiti. Tunafafanua kwa undani katika Sera yetu ya Faragha ya Jiinue iliyosasishwa na unaweza kupitia vidokezo muhimu hapa chini.",
+  "we_need_permission_details": "Kwa nini Jiinue inatumia data yako? Ili kutoa uzoefu wa Jiinue unaobinafsishwa, kuboresha huduma zetu, kuelewa jinsi watumiaji wanavyotumia Jiinue, na zaidi.",
+  "information_collected": "Taarifa Zinazokusanywa",
+  "privacy_policy": "Sera ya Faragha",
+  "terms_of_use": "Masharti ya Matumizi",
+  "location": "Mahali",
+  "location_detail": "Jiinue inakusanya data ya eneo ili kutuwezesha kutambua eneo la leadi unazoshiriki kwenye programu hata wakati programu imefungwa au haitumiki.\n\nTunakusanya taarifa kuhusu eneo lako, kwa usahihi na approximate.",
+  "contacts": "Mawasiliano",
+  "contacts_details": "Jiinue inakusanya orodha yako ya mawasiliano ili kutuwezesha kutambua mawasiliano ambayo unaweza kuongeza kwenye kipengele cha Gumzo ili kutoa urahisi unapoongeza marafiki na pia kuwalika mawasiliano yako kwenye Jiinue.\n\nTunakusanya data kutoka kwa mawasiliano yako kama vile jina, meseji na maelezo.",
+  "device_ids": "Vitambulisho vya Kifaa au Vitambulisho Vingine",
+  "device_ids_details": "Tunakusanya data kuhusu aina ya kifaa ulichosakinisha programu au vitambulisho vingine. Tunatumia data hii kuboresha usalama wakati akaunti yako inatumiwa kwenye kifaa kingine.",
+  "biometric_login": "Ingia kwa Biometriki",
+  "biometric_login_detail": "Jiinue inatumia kidole chako kwa uthibitishaji na kuruhusu malipo na kutoa pesa."
+}

@@ -1,0 +1,18 @@
+{
+  "agree_and_continue": "Accepter et Continuer",
+  "we_need_permission": "Nous avons besoin de certaines autorisations",
+  "we_need_permission_detail": "Il est important que vous compreniez quelles informations Jiinue collecte, comment elle les utilise et comment vous pouvez les contrôler. Nous l'expliquons en détail dans notre Politique de Confidentialité mise à jour de Jiinue, et vous pouvez consulter les points clés ci-dessous.",
+  "we_need_permission_details": "Pourquoi Jiinue utilise vos données ? Pour vous offrir une expérience personnalisée sur Jiinue, améliorer nos services, comprendre comment les utilisateurs utilisent Jiinue, et plus.",
+  "information_collected": "Informations Collectées",
+  "privacy_policy": "Politique de Confidentialité",
+  "terms_of_use": "Conditions d'Utilisation",
+  "location": "Localisation",
+  "location_detail": "Jiinue collecte des données de localisation pour nous permettre d'identifier l'emplacement des leads que vous partagez sur l'application même lorsque l'application est fermée ou inutilisée.\n\nNous collectons des informations sur votre localisation, tant précises qu'approximatives.",
+  "contacts": "Contacts",
+  "contacts_details": "Jiinue collecte votre liste de contacts pour nous permettre d'identifier les contacts que vous pouvez ajouter à la fonction Chat pour plus de commodité lorsque vous ajoutez des amis et pour inviter vos contacts à Jiinue.\n\nNous collectons des données sur vos contacts tels que le nom, les messages et les notes.",
+  "device_ids": "ID des Appareils ou Autres ID",
+  "device_ids_details": "Nous collectons des données sur le type d'appareil sur lequel vous avez installé l'application ou d'autres identifiants. Nous utilisons ces données pour améliorer la sécurité lorsque votre compte est utilisé sur un appareil différent.",
+  "biometric_login": "Connexion Biométrique",
+  "biometric_login_detail": "Jiinue utilise votre empreinte digitale pour l'authentification et pour approuver les paiements et les retraits."
+}
+

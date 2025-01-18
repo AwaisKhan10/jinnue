@@ -1,0 +1,45 @@
+name: jiinue
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Add localization dependency properly
+  flutter_localizations:
+    sdk: flutter
+  intl:
+  
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  device_preview: ^1.2.0
+  flutter_screenutil: ^5.9.3
+  change_app_package_name: ^1.4.0
+  country_picker:
+  get: 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/locales/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter_18pt-Regular.ttf
+        - asset: assets/fonts/Inter_28pt-Bold.ttf
+          weight: 700
